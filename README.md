@@ -251,6 +251,109 @@ For complete request and response examples, visit the Interactive Swagger docume
 https://luteras.com/swagger
 
 ---
+---
+
+# 💻 Code Examples
+
+The examples below demonstrate how to authenticate and verify software licenses using the LUTERAS API.
+
+---
+
+## JavaScript (Fetch API)
+
+```javascript
+const response = await fetch(
+  "https://luteras.com/api/v1/licenses/verify",
+  {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": "YOUR_API_KEY"
+    },
+    body: JSON.stringify({
+      license_key: "YOUR_LICENSE_KEY"
+    })
+  }
+);
+
+const result = await response.json();
+
+console.log(result);
+```
+
+---
+
+## Python
+
+```python
+import requests
+
+url = "https://luteras.com/api/v1/licenses/verify"
+
+headers = {
+    "x-api-key": "YOUR_API_KEY"
+}
+
+payload = {
+    "license_key": "YOUR_LICENSE_KEY"
+}
+
+response = requests.post(url, json=payload, headers=headers)
+
+print(response.json())
+```
+
+---
+
+## PHP
+
+```php
+<?php
+
+$curl = curl_init();
+
+curl_setopt_array($curl, [
+    CURLOPT_URL => "https://luteras.com/api/v1/licenses/verify",
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_POST => true,
+    CURLOPT_HTTPHEADER => [
+        "x-api-key: YOUR_API_KEY",
+        "Content-Type: application/json"
+    ],
+    CURLOPT_POSTFIELDS => json_encode([
+        "license_key" => "YOUR_LICENSE_KEY"
+    ])
+]);
+
+$response = curl_exec($curl);
+
+curl_close($curl);
+
+echo $response;
+```
+
+---
+
+## cURL
+
+```bash
+curl -X POST https://luteras.com/api/v1/licenses/verify \
+-H "x-api-key: YOUR_API_KEY" \
+-H "Content-Type: application/json" \
+-d '{
+  "license_key":"YOUR_LICENSE_KEY"
+}'
+```
+
+---
+
+For additional examples and live API testing, visit:
+
+Interactive Swagger API
+
+https://luteras.com/swagger
+
+---
 
 #  Start Here
 
