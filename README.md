@@ -111,9 +111,7 @@ https://luteras.com/swagger
 
 Use the Create License endpoint to issue your first software license.
 
-POST
-
-/api/v1/licenses/create
+POST/api/v1/licenses/create
 
 ---
 
