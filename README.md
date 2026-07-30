@@ -1,4 +1,4 @@
-  LUTERAS TECH
+ ## LUTERAS TECH
 
 ## Developer Resources
 
@@ -32,40 +32,41 @@ LUTERAS provides all of these services through a single secure API, allowing you
 
 ## Everything in One Platform
 
-   Software Licensing
+✅ Software Licensing
 
 Issue, verify and manage software license keys for desktop, web and mobile applications.
 
-   API Key Management
+✅ API Key Management
 
 Create, rotate, reveal and revoke API keys securely from one dashboard.
 
-   JWT Authentication
+✅ JWT Authentication
 
 Protect developer endpoints with secure JWT authentication.
 
-   Subscription Billing
+✅ Subscription Billing
 
 Manage subscriptions, recurring payments and customer plans without building your own billing system.
 
-   Usage Tracking
+✅ Usage Tracking
 
 Track API requests, monitor usage and prepare for usage-based billing.
 
-   Developer Dashboard
+✅ Developer Dashboard
 
 Manage licenses, API keys, subscriptions and integrations from a single dashboard.
 
-   Interactive Swagger API
+✅ Interactive Swagger API
 
 Test every endpoint directly in your browser before writing code.
 
 https://luteras.com/swagger
 
- Production Ready
+✅ Production Ready
 
 Built with secure authentication, HTTPS, rate limiting and production-ready APIs.
 
+---
 ---
 
 #  Start Here
