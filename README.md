@@ -130,7 +130,7 @@ You're now ready to integrate LUTERAS into your application.
 ---
 ---
 
-# 🔐 Authentication
+##  Authentication
 
 LUTERAS secures its platform using JWT authentication and API Keys.
 
