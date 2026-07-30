@@ -1,5 +1,22 @@
   LUTERAS TECH
 
+## Developer Resources
+
+   Developer Portal
+https://luteras.com
+
+   Documentation
+https://luteras.com/docs
+
+   Interactive Swagger API
+https://luteras.com/swagger
+
+   Python SDK
+https://github.com/Luteras-concepts/luteras-python-sdk
+
+   Support
+support@luteras.com
+
 > One API for software licensing, API keys, subscriptions, JWT authentication and usage tracking.
 
 Power your SaaS, desktop application, mobile app or API with the LUTERAS Developer Platform.
