@@ -507,6 +507,82 @@ LUTERAS returns standard HTTP status codes and JSON responses.
 - Do not expose internal server errors directly to end users.
 
 ---
+---
+
+## Frequently Asked Questions
+
+Q: Do I need to host my own license server?
+
+No. LUTERAS hosts and manages the entire licensing platform for you.
+
+
+---
+
+Q: Can I use LUTERAS for desktop applications?
+
+Yes. LUTERAS supports desktop, web, mobile applications and APIs.
+
+
+---
+
+Q: How do I create an API key?
+
+Sign in to the Developer Dashboard, create a project, then generate an API key.
+
+
+---
+
+Q: Does LUTERAS support JWT authentication?
+
+Yes. JWT tokens can be generated and verified to secure your APIs.
+
+
+---
+
+Q: Can I test the API before writing code?
+
+Yes.
+
+Swagger Documentation:
+
+https://luteras.com/swagger
+
+
+---
+
+Q: Which programming languages are supported?
+
+Any language capable of making HTTPS requests can integrate with LUTERAS, including:
+
+Node.js
+
+Python
+
+PHP
+
+Java
+
+C#
+
+Go
+
+Ruby
+
+
+
+---
+
+Q: Where can I get help?
+
+Website: https://luteras.com
+
+Documentation: https://luteras.com/docs
+
+Support: support@luteras.com
+
+
+---
+
 
 #  Start Here
 
