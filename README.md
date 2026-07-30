@@ -433,6 +433,80 @@ Before going live, make sure you have completed the following:
 - ✅ Production environment configured
 
 ---
+---
+
+# ❌ Error Codes & Responses
+
+LUTERAS returns standard HTTP status codes and JSON responses.
+
+## Success Responses
+
+| Status | Description |
+|---------|-------------|
+| 200 OK | Request completed successfully |
+| 201 Created | Resource created successfully |
+
+---
+
+## Client Errors
+
+| Status | Description |
+|---------|-------------|
+| 400 Bad Request | Invalid request payload |
+| 401 Unauthorized | Missing or invalid JWT token |
+| 403 Forbidden | Access denied |
+| 404 Not Found | Resource not found |
+| 409 Conflict | Resource already exists |
+| 422 Unprocessable Entity | Validation failed |
+| 429 Too Many Requests | Rate limit exceeded |
+
+---
+
+## Server Errors
+
+| Status | Description |
+|---------|-------------|
+| 500 Internal Server Error | Unexpected server error |
+| 503 Service Unavailable | Service temporarily unavailable |
+
+---
+
+## Example Error Response
+
+```json
+{
+  "success": false,
+  "message": "License not found",
+  "status": 404
+}
+```
+
+---
+
+## Example Success Response
+
+```json
+{
+  "success": true,
+  "message": "License verified successfully",
+  "license": {
+    "status": "active",
+    "expires_at": "2027-12-31"
+  }
+}
+```
+
+---
+
+## Error Handling Recommendations
+
+- Always check the HTTP status code before processing the response.
+- Display user-friendly error messages.
+- Retry only when appropriate (for example, after a `429 Too Many Requests` response).
+- Log unexpected errors to help with troubleshooting.
+- Do not expose internal server errors directly to end users.
+
+---
 
 #  Start Here
 
