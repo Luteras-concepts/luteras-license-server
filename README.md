@@ -69,9 +69,7 @@ Built with secure authentication, HTTPS, rate limiting and production-ready APIs
 ---
 ---
 
----
-
-# 🚀 Quick Start
+#  Quick Start
 
 Get started with LUTERAS in just a few minutes.
 
