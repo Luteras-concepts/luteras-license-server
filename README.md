@@ -69,6 +69,68 @@ Built with secure authentication, HTTPS, rate limiting and production-ready APIs
 ---
 ---
 
+---
+
+# 🚀 Quick Start
+
+Get started with LUTERAS in just a few minutes.
+
+## Step 1 — Create a Developer Account
+
+Register a free developer account.
+
+https://luteras.com/register
+
+---
+
+## Step 2 — Subscribe to a Plan
+
+Choose the plan that fits your application.
+
+https://luteras.com/pricing
+
+---
+
+## Step 3 — Generate an API Key
+
+Create an API Key from your Developer Dashboard.
+
+Developer Dashboard
+
+https://luteras.com/dashboard
+
+---
+
+## Step 4 — Test the API
+
+Open the interactive Swagger documentation and make your first API request.
+
+https://luteras.com/swagger
+
+---
+
+## Step 5 — Create Your First License
+
+Use the Create License endpoint to issue your first software license.
+
+POST
+
+/api/v1/licenses/create
+
+---
+
+## Step 6 — Verify a License
+
+Verify licenses directly from your application.
+
+POST
+
+/api/v1/licenses/verify
+
+---
+
+You're now ready to integrate LUTERAS into your application.
+---
 #  Start Here
 
   Interactive Swagger API
