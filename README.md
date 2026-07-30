@@ -582,7 +582,109 @@ Support: support@luteras.com
 
 
 ---
+---
 
+## Roadmap
+
+We are continuously improving LUTERAS to make software licensing and subscription management easier for developers.
+
+# Current Features
+
+✅ Software Licensing
+
+✅ API Key Management
+
+✅ JWT Authentication
+
+✅ Subscription Billing
+
+✅ Usage Tracking
+
+✅ Interactive Swagger API
+
+✅ Developer Dashboard
+
+
+# Coming Soon
+
+SDKs for additional programming languages
+
+Webhooks
+
+OAuth Authentication
+
+Team & Organization Management
+
+Analytics Dashboard
+
+CLI Tool
+
+Marketplace Integrations
+
+
+---
+
+# Contributing
+
+We welcome contributions from the developer community.
+
+If you'd like to contribute:
+
+1. Fork this repository.
+
+
+2. Create a feature branch.
+
+
+3. Commit your changes.
+
+
+4. Submit a Pull Request.
+
+
+
+Please ensure your code follows our coding standards and includes appropriate tests.
+
+
+---
+
+License
+
+Copyright © LUTERAS TECH.A Product of Luteras Concepts 
+
+All rights reserved.
+
+For licensing inquiries, contact:
+
+support@luteras.com
+
+
+---
+
+Connect With Us
+
+ #  Website
+
+https://luteras.com
+
+ #  Documentation
+
+https://luteras.com/docs
+
+ #  Swagger
+
+https://luteras.com/swagger
+
+ # Python SDK
+
+https://github.com/Luteras-concepts/luteras-python-sdk
+
+ # Support
+
+support@luteras.com
+
+---
+---
 
 #  Start Here
 
