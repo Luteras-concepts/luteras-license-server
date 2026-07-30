@@ -184,6 +184,73 @@ API Keys are required for:
 - Never commit secrets to GitHub.
 
 ---
+---
+
+##  API Overview
+
+LUTERAS exposes a RESTful API over HTTPS. All endpoints return JSON and are designed for easy integration into desktop applications, SaaS platforms, mobile apps and backend services.
+
+## Base URL
+
+```
+https://luteras.com
+```
+
+## Available API Groups
+
+### 🔐 Authentication
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/register` | Register a developer account |
+| POST | `/api/login` | Login and receive a JWT token |
+
+---
+
+### 🔑 API Keys
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/create-api-key` | Create an API Key |
+| GET | `/api/api-keys` | List API Keys |
+| GET | `/api/api-keys/{key_id}` | Reveal an API Key |
+| DELETE | `/api/api-keys/{key_id}` | Delete an API Key |
+
+---
+
+### 📄 Software Licensing
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/v1/licenses/create` | Create a software license |
+| POST | `/api/v1/licenses/verify` | Verify a software license |
+
+---
+
+### 💳 Billing
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/init-payment` | Initialize subscription payment |
+| POST | `/api/cancel-subscription` | Cancel an active subscription |
+
+---
+
+### 📊 Dashboard
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/dashboard` | Developer dashboard |
+| GET | `/api/developer-progress` | Integration progress |
+| GET | `/api/onboarding` | Developer onboarding status |
+
+---
+
+For complete request and response examples, visit the Interactive Swagger documentation.
+
+https://luteras.com/swagger
+
+---
 
 #  Start Here
 
