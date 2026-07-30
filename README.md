@@ -126,7 +126,65 @@ POST
 ---
 
 You're now ready to integrate LUTERAS into your application.
+
 ---
+---
+
+# 🔐 Authentication
+
+LUTERAS secures its platform using JWT authentication and API Keys.
+
+## JWT Authentication
+
+After logging in, you'll receive a JWT access token.
+
+Include it in the Authorization header for protected endpoints.
+
+```http
+Authorization: Bearer YOUR_JWT_TOKEN
+```
+
+JWT is required for:
+
+- Dashboard endpoints
+- Subscription management
+- Developer profile
+- Billing operations
+- Account management
+
+---
+
+## API Keys
+
+Generate an API Key from your Developer Dashboard.
+
+Include it in every licensing request.
+
+```http
+x-api-key: YOUR_API_KEY
+```
+
+API Keys are required for:
+
+- Create License
+- Verify License
+- License management
+- Software activation
+- API integrations
+
+---
+
+## Security Best Practices
+
+- Never expose your API Keys in frontend applications.
+- Store API Keys in secure environment variables.
+- Always use HTTPS in production.
+- Rotate API Keys periodically.
+- Keep JWT tokens private.
+- Never commit secrets to GitHub.
+
+---
+
 #  Start Here
 
   Interactive Swagger API
