@@ -354,6 +354,85 @@ Interactive Swagger API
 https://luteras.com/swagger
 
 ---
+---
+
+# 🔒 Security Best Practices
+
+LUTERAS is built with security as a core principle. Follow these best practices when integrating with the API.
+
+## Protect Your API Keys
+
+- Never expose API Keys in frontend applications.
+- Store API Keys in environment variables.
+- Rotate API Keys regularly.
+- Delete unused API Keys immediately.
+
+---
+
+## Protect JWT Tokens
+
+- Store JWT tokens securely.
+- Always send JWT tokens using the Authorization header.
+
+```http
+Authorization: Bearer YOUR_JWT_TOKEN
+```
+
+- Never expose JWT tokens publicly.
+- Refresh expired tokens by logging in again.
+
+---
+
+## Always Use HTTPS
+
+All production API requests should use HTTPS.
+
+```
+https://luteras.com
+```
+
+Never send credentials over unsecured HTTP.
+
+---
+
+## Validate License Responses
+
+Always verify the response returned by the License Verification API before granting access to your software.
+
+Recommended checks include:
+
+- License status
+- Expiration date
+- Subscription status
+- Activation status
+
+---
+
+## Rate Limiting
+
+LUTERAS applies rate limiting to protect the platform and ensure fair usage.
+
+If your application receives a **429 Too Many Requests** response:
+
+- Retry after a short delay.
+- Implement exponential backoff.
+- Avoid unnecessary repeated requests.
+
+---
+
+## Production Checklist
+
+Before going live, make sure you have completed the following:
+
+- ✅ HTTPS enabled
+- ✅ API Key stored securely
+- ✅ JWT authentication implemented
+- ✅ License verification integrated
+- ✅ Error handling implemented
+- ✅ Logging enabled
+- ✅ Production environment configured
+
+---
 
 #  Start Here
 
